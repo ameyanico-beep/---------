@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ログイン - 勤怠管理</title>
+</head>
+<body style="text-align: center; padding-top: 100px; background-color: #f0f8ff;">
+    <h1>勤怠管理システム</h1>
+    <form method="POST">
+        <p>ID: <input type="text" name="user_id" placeholder="IDを入れてな"></p>
+        <p>PW: <input type="password" name="password" placeholder="パスワード"></p>
+        <button type="submit">ログイン</button>
+    </form>
+    
+    <!-- エラーメッセージがある時だけ表示される場所 -->
+    {% if error %}
+        <p style="color: red;">{{error}}</p>
+    {% endif %}
+</body>
+</html>
