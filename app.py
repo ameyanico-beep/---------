@@ -2,7 +2,7 @@ from flask import Flask, render_template, request, redirect, url_for
 
 app = Flask(__name__)
 
-# 仮のユーザー情報（本当はデータベースに保存するけど、今はこれで！）
+
 ID_OK = "yuka"
 PW_OK = "1234"
 
